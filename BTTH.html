@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <title>Phiếu nhập kho sách</title>
+    </head>
+    <body>
+        <h2>Chương trình nhập sách thư viện</h2>
+        <script>
+        let tenSach = prompt("Nhập tên sách:");
+        let tacGia = prompt("Nhập tên tác giả:");
+        let namXB = prompt("Nhập năm xuất bản:");
+        let giaTien = prompt("Nhập giá tiền một cuốn:");
+        let soLuong = prompt("Nhập số lượng nhập kho:");
+        tenSach = tenSach.trim().toUpperCase();
+        tacGia = tacGia.toUpperCase();
+        namXB = Number(namXB);
+        giaTien = Number(giaTien);
+        soLuong = Number(soLuong);
+        let baKyTuTacGia = tacGia.substring(0, 3);
+        let soNgauNhien = Math.floor(Math.random() * 1000) + 1;
+        let maSach = `${baKyTuTacGia}${namXB}-${soNgauNhien}`;
+
+        let namHienTai = 2026;
+        let tuoiSach = namHienTai - namXB;
+        let tongGiaTri = giaTien * soLuong;
+
+        let nganKe = Math.floor(Math.random() * 10) + 1;
+        console.log(`--- PHIẾU NHẬP KHO ---
+        Mã sách: ${maSach}
+        Tên sách: ${tenSach}
+        Tác giả: ${tacGia}
+        Năm xuất bản: ${namXB}
+        Tuổi sách: ${tuoiSach} năm
+        Tổng giá trị: ${tongGiaTri} VNĐ
+        Ngăn kệ gợi ý: Kệ số ${nganKe}`);
+        </script>
+    </body>
+</html>
